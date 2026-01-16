@@ -53,7 +53,7 @@ public class AccountingLedgerApp {
         //What would you like to do
         //list options
         //
-        System.out.println("Welcome to the main menu ");
+        System.out.println("Welcome to the Mark Gym Acounting Ledger ");
         System.out.println("What would you like to do? ");
         System.out.println("""
                \tAdd Deposit(A)
@@ -120,5 +120,8 @@ public class AccountingLedgerApp {
         }catch (IOException e){
             System.out.println("could not complete action"+e);
         }
+
     }
+
+
 }
